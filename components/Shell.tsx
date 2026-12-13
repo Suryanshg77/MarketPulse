@@ -63,8 +63,13 @@ export default function Shell({
               MP
             </div>
             <div>
-              <div className="text-sm font-bold tracking-tight text-navy leading-none">
-                MARKETPULSE
+              <div className="flex items-baseline gap-1">
+                <span className="text-sm font-bold tracking-tight text-navy leading-none">
+                  MARKETPULSE
+                </span>
+                <span className="text-[10px] font-normal text-subink whitespace-nowrap">
+                  - by Suryansh
+                </span>
               </div>
               <div className="text-[11px] text-subink mt-1">
                 India Expansion Suite
