@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F5F8FC;
+  color: #243247;
+  font-feature-settings: "tnum" on, "lnum" on;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: #FFFFFF !important;
+  }
+  .print-page-break {
+    page-break-before: always;
+  }
+}
